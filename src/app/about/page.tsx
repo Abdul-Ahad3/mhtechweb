@@ -129,7 +129,7 @@ export default function AboutPage() {
                     width={1600}
                     height={1600}
                     sizes="(min-width: 640px) 224px, 192px"
-                    className="h-auto w-48 sm:w-56 dark:hidden"
+                    className="h-auto w-48 transition-[transform,filter] duration-300 ease-out hover:-translate-y-2 hover:[filter:drop-shadow(0_0_26px_rgba(110,175,240,0.95))_drop-shadow(0_28px_54px_rgba(75,126,175,0.75))] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:w-56 dark:hidden"
                   />
                   <Image
                     src={person.photo.dark}
@@ -137,7 +137,7 @@ export default function AboutPage() {
                     width={1600}
                     height={1600}
                     sizes="(min-width: 640px) 224px, 192px"
-                    className="hidden h-auto w-48 sm:w-56 dark:block"
+                    className="hidden h-auto w-48 transition-[transform,filter] duration-300 ease-out hover:-translate-y-2 hover:[filter:drop-shadow(0_0_30px_rgba(150,205,255,0.95))_drop-shadow(0_28px_60px_rgba(134,180,224,0.7))] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:w-56 dark:block"
                   />
 
                   <p className="mt-6 text-sm font-semibold uppercase tracking-[0.12em] text-steel-dark">
