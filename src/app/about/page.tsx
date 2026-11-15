@@ -4,7 +4,8 @@ import Link from "next/link";
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHead";
-import { COMPANY_CONTACT, COMPANY_LOGO, COMPANY_TAGLINE } from "@/lib/company";
+import { COMPANY_CONTACT, COMPANY_LOGO } from "@/lib/company";
+import Tag from "@/components/ui/Tag";
 import { SERVICES } from "@/lib/services";
 
 export const metadata: Metadata = {
@@ -15,7 +16,6 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   const { email, phone, address } = COMPANY_CONTACT;
-  const { light, dark, alt, width, height } = COMPANY_LOGO;
 
   return (
     <>
@@ -77,27 +77,84 @@ export default function AboutPage() {
       </section>
 
       <section id="identity" className="section-y border-y bg-hero">
-        <Container className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-          <div className="flex items-center justify-center rounded-lg border bg-white p-8 sm:p-12">
-            <Image
-              src={light}
-              alt={alt}
-              width={width}
-              height={height}
-              className={`h-auto w-full max-w-xs ${dark ? "dark:hidden" : ""}`}
-            />
-            {dark && (
-              <Image
-                src={dark}
-                alt={alt}
-                width={width}
-                height={height}
-                className="hidden h-auto w-full max-w-xs dark:block"
-              />
-            )}
-          </div>
+        <Container>
+          <SectionHeading align="center" title="Meet the Founders" />
 
-          <SectionHeading eyebrow="Company identity" title={COMPANY_TAGLINE} />
+          <ul className="mx-auto mt-16 grid max-w-4xl gap-16 sm:grid-cols-2">
+            {[
+              {
+                name: "Sardar Hasnain Ali",
+                role: "Founder",
+                photo: {
+                  light: "/founder-light.png",
+                  dark: "/founder-dark.png",
+                },
+                expertise: [
+                  "Firmware",
+                  "Embedded systems",
+                  "BLE and sensor drivers",
+                  "Software development",
+                  "IoT",
+                  "Companion mobile apps",
+                  "Edge AI and computer vision software",
+                ],
+              },
+              {
+                name: "Maham Shahid",
+                role: "Co-founder",
+                photo: {
+                  light: "/cofounder-light.png",
+                  dark: "/cofounder-dark.png",
+                },
+                expertise: [
+                  "Electronics",
+                  "PCB design",
+                  "Sensor interfaces",
+                  "SoCs",
+                  "Hardware prototyping",
+                  "Wearable and sensing hardware",
+                  "Edge AI hardware platforms",
+                ],
+              },
+            ].map((person) => {
+              const alt = `${person.name}, ${person.role.toLowerCase()}`;
+              return (
+                <li
+                  key={person.name}
+                  className="flex flex-col items-center text-center"
+                >
+                  <Image
+                    src={person.photo.light}
+                    alt={alt}
+                    width={1600}
+                    height={1600}
+                    sizes="(min-width: 640px) 224px, 192px"
+                    className="h-auto w-48 sm:w-56 dark:hidden"
+                  />
+                  <Image
+                    src={person.photo.dark}
+                    alt={alt}
+                    width={1600}
+                    height={1600}
+                    sizes="(min-width: 640px) 224px, 192px"
+                    className="hidden h-auto w-48 sm:w-56 dark:block"
+                  />
+
+                  <p className="mt-6 text-sm font-semibold uppercase tracking-[0.12em] text-steel-dark">
+                    {person.role}
+                  </p>
+                  <h3 className="mt-2 text-4xl">{person.name}</h3>
+                  <ul className="mt-4 flex flex-wrap justify-center gap-2">
+                    {person.expertise.map((item) => (
+                      <li key={item}>
+                        <Tag>{item}</Tag>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              );
+            })}
+          </ul>
         </Container>
       </section>
 
