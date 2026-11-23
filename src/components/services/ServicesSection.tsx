@@ -37,7 +37,7 @@ export default function ServiceSection({
               </li>
             ))}
           </ul>
-          <Button>{cta}</Button>
+          <Button href="/contact" className="mt-8 w-full sm:mt-10 sm:w-auto">{cta}</Button>
         </div>
       </Container>
     </section>
