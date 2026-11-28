@@ -15,7 +15,7 @@ export type Career = {
   department: string;
   employment: "Full-time";
   workArrangements: "Remote / Hybrid / On-site";
-  deadline: "10 December 2026";
+  deadline: "15 December 2026";
   level: "Entry level";
   experience: "Fresh graduates or approximately 1 year of relevant experience";
   education: "Bachelor’s degree in Electrical Engineering";
