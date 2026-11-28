@@ -37,7 +37,7 @@ export const CAREERS: Career[] = [
     department: "Firmware and Embedded Systems",
     employment: "Full-time",
     workArrangements: "Remote / Hybrid / On-site",
-    deadline: "10 December 2026",
+    deadline: "15 December 2026",
     level: "Entry level",
     experience:
       "Fresh graduates or approximately 1 year of relevant experience",
@@ -109,7 +109,7 @@ export const CAREERS: Career[] = [
     department: "Hardware Engineering",
     employment: "Full-time",
     workArrangements: "Remote / Hybrid / On-site",
-    deadline: "10 December 2026",
+    deadline: "15 December 2026",
     level: "Entry level",
     experience:
       "Fresh graduates or approximately 1 year of relevant experience",
