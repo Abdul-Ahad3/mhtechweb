@@ -16,4 +16,7 @@ export const PARTNER_LOGOS: PartnerLogo[] = [
   { name: "Swish Hoop", src: "/companies/swish-hoop.png" },
   { name: "TalkShift", src: "/companies/talk-shift.png" },
   { name: "Highon", src: "/companies/highon.png" },
+  { name: "Skillion Vision", src: "/companies/skillion.png" },
+  { name: "Versarys", src: "/companies/versarys.png" },
+  { name: "Welch Solutions", src: "/companies/welch-solutions.jpeg" },
 ];
