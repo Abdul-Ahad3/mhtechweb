@@ -5,6 +5,7 @@ import FeatureProduct from "@/components/home/FeatureProduct";
 import SelectedWork from "@/components/home/SelectedWork";
 import EngineeringProcess from "@/components/home/EnggProcess";
 import ContactCTA from "@/components/home/ContactCTA";
+import Reviews from "@/components/home/Reviews";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <FeatureProduct />
       <SelectedWork />
       <EngineeringProcess />
+      <Reviews />
       <ContactCTA />
     </>
   );
