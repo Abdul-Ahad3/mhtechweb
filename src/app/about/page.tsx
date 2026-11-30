@@ -7,6 +7,7 @@ import SectionHeading from "@/components/ui/SectionHead";
 import { COMPANY_CONTACT, COMPANY_FOUNDERS } from "@/lib/company";
 import Tag from "@/components/ui/Tag";
 import { SERVICES } from "@/lib/services";
+import ReviewsSection from "@/components/about/Reviews";
 
 export const metadata: Metadata = {
   title: "About",
@@ -125,8 +126,10 @@ export default function AboutPage() {
               );
             })}
           </ul>
-        </Container>
+        </Container>  
       </section>
+
+      <ReviewsSection />
 
       <section id="contact-details" className="section-y">
         <Container>
