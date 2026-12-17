@@ -4,7 +4,7 @@ export const COMPANY_CONTACT = {
   email: "info@mhtechfusion.com",
   phone: "+49 176 76102577",
   addressDe: "Alter weg 16A, 79112 Freiburg im Breisgau, Germany",
-  addressPk: "2nd Floor, Plot No. 17, Eleve Space, Sector F-6, 44200, Islamabad, Pakistan",
+  addressPk: " MHTechFusion Office, Eleve Space 2nd Floor, Sector F-6, Islamabad 44200, Pakistan",
   linkedin: "https://www.linkedin.com/company/mhtechfusion/",
 };
 
