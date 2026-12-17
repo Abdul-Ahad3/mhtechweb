@@ -1,10 +1,10 @@
 export const COMPANY_TAGLINE = "Innovative Tech Solutions";
 
-// Replace with the verified details
 export const COMPANY_CONTACT = {
   email: "info@mhtechfusion.com",
   phone: "+49 176 76102577",
-  address: "Alter weg 16A, 79112 Freiburg im Breisgau, Germany",
+  addressDe: "Alter weg 16A, 79112 Freiburg im Breisgau, Germany",
+  addressPk: "2nd Floor, Plot No. 17, Eleve Space, Sector F-6, 44200, Islamabad, Pakistan",
   linkedin: "https://www.linkedin.com/company/mhtechfusion/",
 };
 

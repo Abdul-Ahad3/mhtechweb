@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  const { email, phone, address, linkedin } = COMPANY_CONTACT;
+  const { email, phone, addressDe, addressPk, linkedin } = COMPANY_CONTACT;
   const { names, roles, photos, expertise } = COMPANY_FOUNDERS;
 
   return (
@@ -162,16 +162,31 @@ export default function AboutPage() {
                 </a>
               </dd>
             </div>
-            <div className="border-t pt-5">
-              <dt className="text-sm font-medium text-muted">Address</dt>
-              <dd className="mt-2 text-lg font-medium">
-                <a
-                  href={`mailto:${address}`}
-                  className="inline-flex min-h-11 items-center break-all hover:text-steel-dark"
-                >
-                  {address}
-                </a>
-              </dd>
+            <div className="border-t pt-5 sm:col-span-2">
+              <div className="grid gap-6 sm:grid-cols-2">
+                <div>
+                  <dt className="text-sm font-medium text-muted">Address (Germany)</dt>
+                  <dd className="mt-2 text-lg font-medium">
+                    <a
+                      href={`mailto:${addressDe}`}
+                      className="block min-h-11 break-words hover:text-steel-dark"
+                    >
+                      {addressDe}
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-sm font-medium text-muted">Address (Pakistan)</dt>
+                  <dd className="mt-2 text-lg font-medium">
+                    <a
+                      href={`mailto:${addressPk}`}
+                      className="block min-h-11 break-words hover:text-steel-dark"
+                    >
+                      {addressPk}
+                    </a>
+                  </dd>
+                </div>
+              </div>
             </div>
             <div className="border-t pt-5">
               <dt className="text-sm font-medium text-muted">LinkedIn</dt>

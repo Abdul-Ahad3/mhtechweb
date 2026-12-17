@@ -5,7 +5,7 @@ import { COMPANY_CONTACT } from "@/lib/company";
 import { CONTACT_LINK, NAV_LINKS, SITE } from "@/lib/constants";
 
 export default function Footer() {
-  const { email, phone, address, linkedin } = COMPANY_CONTACT;
+  const { email, phone, addressDe, addressPk, linkedin } = COMPANY_CONTACT;
 
   return (
     <footer className="surface-dark bg-navy text-white">
@@ -63,7 +63,8 @@ export default function Footer() {
                   {phone}
                 </a>
               </p>
-              <p className="whitespace-pre-line">{address}</p>
+              <p className="whitespace-pre-line">{addressDe}</p>
+              <p className="whitespace-pre-line">{addressPk}</p>
             </address>
             <Link
               href={CONTACT_LINK.href}
