@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHead";
+import ConsultancyBooking from "@/components/contact/Booking";
 import ContactForm from "../../components/contact/ContactForm";
 
 export const metadata: Metadata = {
@@ -22,6 +23,7 @@ export default function ContactPage() {
           className="mb-10"
         />
         <ContactForm />
+        <ConsultancyBooking />
       </Container>
     </section>
   );
